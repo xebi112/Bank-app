@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGO BANK🏦</title>
+    <link rel="stylesheet"href="bank.css">
+</head>
+<body>
+   
+    <form>
+        <div class="form-container">
+             <!--FOR WHEN USER FRST VISIT SITE-->
+            <div class="page-register" id="registerpage">
+                <div class="slide-in">
+                <h2>Register</h2>
+        <input type="text"placeholder="User Name" id="new-user-name">
+        <input type="password"placeholder="Seurity Password" id="new-user-password">
+        <input type="email"placeholder="Mail" id="new-user-email">
+        <div class="btns-link">
+        <button class="singup-btn" id="signupBtn">Sign up</button>
+      <a href="#" id="goLogin">Log in</a> 
+      <p id="message" class="message-disply"></p>
+    </div>
+    </div>
+
+    </div>
+             <!--FOR WHEN USER ALREADY VISIT SITE-->
+             <div class="hidden" id="loginpage">
+                <div class="slide-in">
+                <h2>Login</h2>
+            <input type="text"placeholder="User Name">
+            <input type="password"placeholder="Seurity Password">
+            <div class="btns-link">
+            <button>Log In</button>  
+            <a href="#" id="goregister">Register</a>
+            </div>
+        </div>
+        </div>
+        </div>
+    </form>
+    <script src="bank.js"></script>
+</body>
+</html>

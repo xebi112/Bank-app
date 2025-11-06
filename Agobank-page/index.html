@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ago Bank</title>
+  <link rel="stylesheet" href="bank.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Nobile:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h2>AGO BANK🏦</h2>
+    <h3 id="header h3">Welcome </h3>
+  </header>
+
+  <main id="page" class="main-page">
+    
+
+    <div class="transaction">
+      <div id="balance-container">
+      <div class="deposit" id="balances"><p>Balance: ₵5,900.00</p></div>
+      </div>
+      <div class="loan-display" id="loan"><p>Loan: ₵0.00</p></div>
+    </div>
+
+    <div class="transfers-container">
+      
+        <div class="transaction-history" >
+          <p>Transaction History</p>
+         <ul id="transaction-list">
+  <li>
+    <div class="text">
+      <h5>Sent ₵500 to Alex Yaw</h5>
+      <button class="del-btn">&times;</button>
+    </div>
+  </li>
+  <li>
+    <div class="text">
+      <h5>Sent ₵300 to Ama</h5>
+      <button class="del-btn">&times;</button>
+    </div>
+  </li>
+  <li>
+    <div class="text">
+      <h5>Sent ₵250 to Kojo</h5>
+      <button class="del-btn">&times;</button>
+    </div>
+  </li>
+  <li>
+    <div class="text">
+      <h5>Sent ₵250 to Emmanuel</h5>
+      <button class="del-btn">&times;</button>
+    </div>
+  </li>
+  <li>
+    <div class="text">
+      <h5>Sent ₵250 to Moses</h5>
+      <button class="del-btn">&times;</button>
+    </div>
+  </li>
+</ul>
+        </div>
+        
+        <div class="form-container">
+        <form class="form">
+          <div class="form-input">
+            <h3>Transfer Money</h3>
+            <input type="text" placeholder="Send to"id="transfer-name">
+            <input type="number" placeholder="Amount (₵)" id="transfer-amount"min="1">
+            <button class="arrow-btn" id="transfer-arrow">&rarr;</button>
+            <p id="err-mesg" class="erro-M"></p>
+          </div>
+        </form>
+      
+       <form class="form-loan-form">
+  <div class="loan-form-input">
+    <h3>Request Loan</h3>
+    <input 
+      type="number" 
+      id="loan-amount" 
+      placeholder="Loan Amount (₵)" 
+      min="1"
+    >
+    
+    <select id="loan-reason" class="loan-request">
+      <option value="" disabled selected>Select Reason</option>
+      <option value="business">Business</option>
+      <option value="education">Education</option>
+      <option value="personal">Personal Use</option>
+      <option value="emergency">Emergency</option>
+    </select>
+    
+    <button class="arrow-btn2" id="loan-arrow2">&rarr;Request Loan</button>
+    <p id="loan-msg" class="erro-M"></p>
+  </div>
+</form>
+
+       
+         <form class="form-loan-form">
+          <div class="form-log-out">
+            <h3>Log Out</h3>
+            <input type="password" placeholder="Pin (🔒)" id="log-out">
+            <button class="arrow-btn3" id="form-log-out-pin">&rarr;</button>
+              <p id="logouterrmesg" class="erro-M"></p>
+          </div>
+        </form>
+      </div>
+      <!-- Loan Approved Modal -->
+<div id="loan-modal" class="modal">
+  <div class="modal-content">
+    <h2>✅ Loan Approved!</h2>
+    <p>Your loan has been successfully approved and added to your account.</p>
+    <button id="close-modal" class="modal-button">OK</button>
+  </div>
+</div>
+<!-- Preloader -->
+<div id="preloader">
+  <div class="loader"></div>
+</div>
+
+  </main>
+
+  <script src="bank.js"></script>
+</body>
+</html>
